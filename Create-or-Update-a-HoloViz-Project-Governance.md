@@ -63,9 +63,9 @@ For member policy, see the description at the top of [HoloViz/HoloViz - MEMBERS.
 The <project name> Project’s equivalently named documents take precedence over any external materials referenced within this linked document above.
 
 
-| **NAME** | **Role** | **GitHub Handle** | **Affiliated Organization** |
-| --- | --- | --- | --- |
-|     |     |     |     |
+| **NAME** | **Role** | **GitHub Handle** |
+| --- | --- | --- |
+|     |     |     |
 ```
 
 7. In GOVERNANCE.md, insert:
