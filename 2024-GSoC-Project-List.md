@@ -1,6 +1,6 @@
 # Panel
 
-- Create a chat-with-holoviz app that utilizes system prompts / RAG / fine-tuning to help users use HoloViz effectively and also have the ability to run code and have it display on the side. An unpolished version of this idea: https://huggingface.co/spaces/ahuang11/panel-fleet
+- Create a chat-with-holoviz LLM app that utilizes system prompts / RAG / fine-tuning to help users use HoloViz effectively and also have the ability to run code and have it display on the side. An unpolished version of this idea: https://huggingface.co/spaces/ahuang11/panel-fleet
 
 - Help expose keyboard shortcuts into Panel widgets so that using Panel apps become much more natural.
 
