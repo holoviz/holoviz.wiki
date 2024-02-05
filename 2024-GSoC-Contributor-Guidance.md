@@ -1,6 +1,6 @@
 🚀 Welcome to the HoloViz 2024 GSoC Application Guide! 🌟
 
-We're thrilled that you're considering joining us. We highly recommend that you reach out via [HoloViz Discord (new-contributors channel)](https://discord.gg/rqY7GvR4jF) ASAP to register your interest and start the discussion about mentorship and project ideas.
+We're thrilled that you're considering joining us. We highly recommend that you reach out via [HoloViz Discord (new-contributors channel)](https://discord.gg/rqY7GvR4jF) ASAP to register your interest and start the discussion about mentorship, project ideas, and weekly timeline.
 
 In addition to all requirements at the Google Summer of Code Site, here's what you need to include in your final application:
 
