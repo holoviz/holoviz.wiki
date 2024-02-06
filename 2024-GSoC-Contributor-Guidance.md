@@ -2,6 +2,14 @@
 
 We're thrilled that you're considering joining us. We highly recommend that you reach out via [HoloViz Discord (new-contributors channel)](https://discord.gg/rqY7GvR4jF) ASAP to register your interest and start the discussion about mentorship, project ideas, and weekly timeline.
 
+Note, the timeline for [GSoC 2024 is here](https://developers.google.com/open-source/gsoc/timeline).
+
+We will prioritize applicants with:
+- Clear and detailed application
+- Relevant prior experience
+- Experience contributing to HoloViz or other open-source projects
+- Understanding of Git and/or GitHub
+
 In addition to all requirements at the Google Summer of Code Site, here's what you need to include in your final application:
 
 
