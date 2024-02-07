@@ -4,7 +4,7 @@ The two themes of our 2024 project ideas are Panel Chat and hvPlot Explorer. [Pa
 
 ## 1. Chat-With-HoloViz LLM Application
 - skills required: Python
-- Mentor: Andrew Huang
+- Mentor: Andrew Huang ([Discord](https://discord.gg/rb6gPXbdAr): @ahnaconda)
 - Expected Size: 350h
 - Level of Difficulty: Medium-Hard
 - Expected Outcome: Build a complete intermediate-level HoloViz dashboard through natural language
@@ -13,7 +13,7 @@ This project involves creating a chat-with-HoloViz LLM app that utilizes system 
 
 ## 2. Expose keyboard hotkeys for Panel apps
 - Skills required: Python
-- Mentor: Andrew Huang
+- Mentor: Andrew Huang ([Discord](https://discord.gg/rb6gPXbdAr): @ahnaconda)
 - Expected Size: 175h
 - Level of Difficulty: Easy-Medium
 - Expected Outcome: Utilize the keyboard for adjusting Panel widgets
@@ -23,7 +23,7 @@ This project involves exposing keyboard shortcuts into Panel widgets so that usi
 
 ## 3. Panel for mobile
 - Skills required: Python, CSS
-- Mentor: Andrew Huang
+- Mentor: Andrew Huang ([Discord](https://discord.gg/rb6gPXbdAr): @ahnaconda)
 - Expected Size: 175h or 350h
 - Level of Difficulty: Medium
 - Expected Outcome: The [demo Panel applications](https://panel.holoviz.org/gallery/index.html) should adapt from desktop to mobile.
@@ -32,7 +32,7 @@ This project involves improving the styling and UX of Panel components, includin
 
 ## 4. Explorer for hvPlot-supported data types
 - Skills required: Python
-- Mentor: Andrew Huang
+- Mentor: Andrew Huang ([Discord](https://discord.gg/rb6gPXbdAr): @ahnaconda)
 - Expected Size: 350h
 - Level of Difficulty: Medium-Hard
 - Expected Outcome: Gallery of Explorer for all hvPlot-supported data types
