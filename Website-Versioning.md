@@ -445,8 +445,15 @@ def list_s3_directories(bucket_name):
   }
 ]
 ```
+   These URLs, together with the URL in `conf.py` for `html_theme_options['switcher']['json_url']`, don't exist yet so the switcher won't work on the site served on CloudFront until the DNS switch. If you want to try the switcher and get a closer experience to the final site after the DNS switch: (1) in this PR, you could temporarily replace `nbsite.holoviz.org` by the CloudFront domain name (`<some_hash>.cloudfront.net`) in these URLs, and deploy *dev* and *main* manually (as described later), and (2) update the `redirect-docs` code to map the CloudFront URL with the final domain by extending the if/elif block below (then deploy the lambda, create a new version, update the version number in the CloudFront distribution default behavior). Make sure to undo the changes in the PR before merging it (or before the final release).
 
-1. Make sure the Github repository has access to the secrets AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY (check in the repo settings). If not, these secrets are available on 1Password.
+```js
+    if (domain == "d143q6f9lgtjhm.cloudfront.net") {
+        domain = "hvplot.holoviz.org";
+    }
+```
+
+1. Make sure the Github repository has access to the secrets `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` (check in the repo settings). If not, these secrets are available on 1Password.
 1. On GitHub in the *Actions* tab, select the `docs` workflow and trigger a *dryrun* build from this working branch.
 1. If successful, trigger a *dev* build from this working branch.
 
