@@ -116,7 +116,7 @@ These changes are based on the original settings of the holoviews.org bucket (wh
 ```
 </details>
 
-- The `redirect-docs` Javascript Lambda function has been created based on the Lambda shared by Bokeh maintainers. It has been extended in various ways, in particular to avoid breaking links that were supported by Github Pages. To that end, we have had to create a Python Lambda `site-directory-manifest` that is invoked by the `docs-publish` workflow. This Lambda parses the bucket to generate a list of directories that is saved as a JSON file called `site_directory_manifest.json` at the bucket root. The `redirect-docs` Lambda will need to read this file for certain paths to figure out how to redirect appropriately.
+- The `redirect-docs` Javascript Lambda function has been created based on the Lambda shared by Bokeh maintainers. It has been extended in various ways, in particular to avoid breaking links that were supported by Github Pages. To that end, we have had to create a Python Lambda `site-directory-manifest` that is invoked by the `docs-publish` workflow. This Lambda parses the bucket to generate a list of directories that is saved as a JSON file called `site_directory_manifest.json` at the bucket root. The `redirect-docs` Lambda will need to read this file for certain paths to figure out how to redirect appropriately. We had to allow the Github user on IAM to invoke the `site-directory-manifest` Lambda function.
 
 
 <details><summary>redirect-docs Javascript Lambda</summary>
