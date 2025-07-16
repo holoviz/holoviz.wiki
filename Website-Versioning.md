@@ -18,26 +18,31 @@ These changes are based on the original settings of the holoviews.org bucket (wh
 
 ```json
 {
-	"Version": "2008-10-17",
-	"Id": "Policy1397632521960",
-	"Statement": [
-    	{
-        	"Effect": "Allow",
-        	"Principal": {"AWS": "*"},
-        	"Action": [
-            	"s3:GetObject",
-            	"s3:DeleteObject"
-        	],
-        	"Resource": "arn:aws:s3:::hvplot.holoviz.org/*"
-    	},
-    	{
-        	"Effect": "Allow",
-        	"Principal": {"AWS": "*"},
-        	"Action": "s3:ListBucket",
-        	"Resource": "arn:aws:s3:::hvplot.holoviz.org",
-        	"Condition": {}
-    	}
-	]
+    "Version": "2008-10-17",
+    "Id": "Policy1397632521960",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Principal": {
+                "AWS": "*"
+            },
+            "Action": [
+                "s3:GetObject",
+                "s3:DeleteObject",
+                "s3:PutObject"
+            ],
+            "Resource": "arn:aws:s3:::hvplot.holoviz.org/*"
+        },
+        {
+            "Effect": "Allow",
+            "Principal": {
+                "AWS": "*"
+            },
+            "Action": "s3:ListBucket",
+            "Resource": "arn:aws:s3:::hvplot.holoviz.org",
+            "Condition": {}
+        }
+    ]
 }
 ```
 </details>
@@ -46,12 +51,16 @@ These changes are based on the original settings of the holoviews.org bucket (wh
 
 ```json
 [
-	{
-    	"AllowedHeaders": [],
-    	"AllowedMethods": ["GET"],
-    	"AllowedOrigins": ["*"],
-    	"ExposeHeaders": []
-	}
+    {
+        "AllowedHeaders": [],
+        "AllowedMethods": [
+            "GET"
+        ],
+        "AllowedOrigins": [
+            "*"
+        ],
+        "ExposeHeaders": []
+    }
 ]
 ```
 </details>
