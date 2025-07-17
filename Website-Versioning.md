@@ -486,8 +486,9 @@ def list_s3_directories(bucket_name):
 
 ## Clean up after release
 
-1. Disable GitHub Pages on the repo
-2. Handle the dev site: set up a redirect from the old dev site to the new one (https://holoviz-dev.github.io/hvplot/ -> https://hvplot.holoviz.org/en/docs/dev), or simply remove it (remove the repo hosting the dev site in the https://github.com/holoviz-dev/ organisation)
+- Disable GitHub Pages on the repo
+- Handle the dev site: set up a redirect from the old dev site to the new one (https://holoviz-dev.github.io/hvplot/ -> https://hvplot.holoviz.org/en/docs/dev), or simply remove it (remove the repo hosting the dev site in the https://github.com/holoviz-dev/ organisation)
+- It's probably a good idea to update some links in the docs to point to the latest version, even if redirects are in place (e.g. https://hvplot.holoviz.org/tutorials/index.html to https://hvplot.holoviz.org/en/docs/latest/tutorials/index.html)
 
 ## Next release
 
