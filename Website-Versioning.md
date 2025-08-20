@@ -148,7 +148,7 @@ const fetchManifest = (domain) =>
       return resolve(directoryManifest);
     }
 
-    if (domain == "hvplot-test.holoviz.org") {
+    if (domain == "d143q6f9lgtjhm.cloudfront.net") {
         domain = "hvplot.holoviz.org";
     }
     const url = `https://s3.amazonaws.com/${domain}/site_directory_manifest.json`;
@@ -175,7 +175,8 @@ const fileExtensions = new Set([
   '.css', '.scss', '.sass', '.less',
   '.js', '.mjs', '.jsx', '.ts', '.tsx',
   '.json', '.jsonld', '.geojson',
-  '.map', // source maps
+  '.map',  // source maps
+  '.inv',  // objects.inv
   
   // Images
   '.jpg', '.jpeg', '.png', '.gif', '.webp', '.avif',
@@ -353,7 +354,6 @@ export async function handler (event, context, callback) {
 
   return callback(null, request);
 };
-
 ```
 </details>
 
