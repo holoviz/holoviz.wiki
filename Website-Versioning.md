@@ -208,6 +208,7 @@ const fileExtensions = new Set([
   '.py', '.rb', '.php', '.java', '.c', '.cpp',
   '.rs', '.go', '.swift', '.kt',
   '.md', '.markdown', '.rst', '.asciidoc',
+  '.ipynb',
   
   // Other
   '.log', '.bak', '.tmp', '.cache',
