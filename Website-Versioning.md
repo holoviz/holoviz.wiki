@@ -435,7 +435,7 @@ def list_s3_directories(bucket_name):
 ```json
 [
   {
-    "name": "0.9.0 (latest)",
+    "name": "0.9 (latest)",
     "version": "0.9.0",
     "url": "https://nbsite.holoviz.org/en/docs/latest/",
     "preferred": true
