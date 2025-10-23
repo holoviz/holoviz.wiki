@@ -90,7 +90,7 @@ These changes are based on the original settings of the holoviews.org bucket (wh
 
    <img width="374" height="102" alt="image" src="https://github.com/user-attachments/assets/b9acb569-b0d1-4cb1-aa94-78689753f21f" />
 
-   Add the Lambda function `redirect-docs` to enable all sorts of redirects (e.g., `/` to `/en/docs/latest/, pretty URLs, `folder` to `folder/index.html`, etc.)
+   Add the Lambda function `redirect-docs` to enable all sorts of redirects (e.g., `/` to `/en/docs/latest/`, pretty URLs, `folder` to `folder/index.html`, etc.)
    
    <img width="985" height="157" alt="image" src="https://github.com/user-attachments/assets/e6f4c66d-bb16-40b7-b09e-0e58d5bfab4f" />
 
