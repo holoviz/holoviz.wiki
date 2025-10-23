@@ -430,7 +430,7 @@ def list_s3_directories(bucket_name):
 
 ## Release Preparation
 
-1. Open a PR to the repo with the changes from the previous section. The content of `switcher.json` should look like this, with the version (0.9.0 in the example) being the first one you aim to release part of the versioned website.
+1. Open a PR to the repo with the changes from the previous section. The content of `doc/_static/switcher.json` should look like this, with the version (0.9.0 in the example) being the first one you aim to release part of the versioned website.
 
 ```json
 [
