@@ -1,5 +1,3 @@
-# 2025 GSoC Project List
-
 ## **Sub-Organization Name**
 
 HoloViz
