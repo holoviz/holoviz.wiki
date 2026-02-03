@@ -33,7 +33,7 @@ Bring first-class xarray support to Lumen for scalable, labeled, and scientific 
 
 ### **Intensity**
 
-Hard
+Hard (350 hours)
 
 ### **Priority**
 
@@ -77,7 +77,7 @@ Enable AI agents to create and manipulate HoloViz dashboards via MCP.
 
 ### **Intensity**
 
-Moderate
+Moderate (350 hours)
 
 ### **Priority**
 
