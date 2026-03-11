@@ -6,7 +6,7 @@ HoloViz
 
 New contributors should first read the [contributing guide](https://holoviz.org/contribute.html) and learn the basics of [HoloViz](https://holoviz.org/index.html). Also they should read through some of the [examples](https://examples.holoviz.org/).
 
-If you're interested in participating, reach out on [[Discord](https://discord.com/invite/rb6gPXbdAr)](https://discord.com/invite/rb6gPXbdAr) in **#2026-gsoc** with a Google Docs link that answers the following questions:
+If you're interested in participating, reach out on [Discord](https://discord.com/invite/rb6gPXbdAr) in **#2026-gsoc** with a Google Docs link that answers the following questions:
 
 1. What's your name?
 2. Why are you interested in HoloViz?
