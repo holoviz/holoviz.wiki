@@ -6,7 +6,18 @@ HoloViz
 
 New contributors should first read the [contributing guide](https://holoviz.org/contribute.html) and learn the basics of [HoloViz](https://holoviz.org/index.html). Also they should read through some of the [examples](https://examples.holoviz.org/).
 
-If you are a student interested in participating, please contact us [via our Discourse site](https://discourse.holoviz.org/) or [Discord Channel](https://discord.com/invite/rb6gPXbdAr)
+If you're interested in participating, reach out on [[Discord](https://discord.com/invite/rb6gPXbdAr)](https://discord.com/invite/rb6gPXbdAr) in **#2026-gsoc** with a Google Docs link that answers the following questions:
+
+1. What's your name?
+2. Why are you interested in HoloViz?
+3. Have you used HoloViz? Through academia, work, or just for fun?
+4. If so, show us something you made with it, anything you're proud of!
+5. Which project idea excites you most, and why?
+6. Anything else worth knowing? Whatever feels relevant!
+
+Please **ensure the Google Docs' View permissions is granted** to `a.holoviz.dev@gmail.com` (or make it public if you don't mind others reading it).
+
+Note, if you're going to use AI, be sure you're willing to read through it yourself too, because we might have to sift through hundreds of applications!
 
 ## **Mentors**
 
