@@ -17,7 +17,7 @@ To be considered as a GSoC student, reach out on [Discord](https://discord.com/i
 
 Please **ensure the Google Docs' View permissions is granted** to `a.holoviz.dev@gmail.com` (or make it public if you don't mind others reading it).
 
-Note, if you're going to use AI, be sure you're willing to read through it yourself too, because we might have to sift through hundreds of applications! Few tips: it's not fun to read through pages of AI generated text, less is more, and imagine yourself as the reviewer.
+Note, if you're going to use AI, be sure you're willing to read through it yourself too, because we might have to sift through hundreds of applications! Few tips: it's not fun to read through pages of AI generated text, less is more, and imagine yourself as the reviewer. Lastly, be sure to actually register on [GSoC](https://summerofcode.withgoogle.com/register/contributor).
 
 ## **Mentors**
 
