@@ -4,7 +4,7 @@ HoloViz
 
 ## Getting Started
 
-New contributors should must read the [contributing guide](https://holoviz.org/contribute.html), especially the AI README, and learn the basics of [HoloViz](https://holoviz.org/index.html). Also they should read through some of the [examples](https://examples.holoviz.org/).
+New contributors must read the [contributing guide](https://holoviz.org/contribute.html), especially the AI README, and learn the basics of [HoloViz](https://holoviz.org/index.html). Also they should read through some of the [examples](https://examples.holoviz.org/).
 
 To be considered as a GSoC student, reach out on [Discord](https://discord.com/invite/rb6gPXbdAr) on **#2026-gsoc** with a Google Docs link that answers the following questions:
 
