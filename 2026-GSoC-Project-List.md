@@ -17,7 +17,7 @@ To be considered as a GSoC student, reach out on [Discord](https://discord.com/i
 
 Please **ensure the Google Docs' View permissions is granted** to `a.holoviz.dev@gmail.com` (or make it public if you don't mind others reading it).
 
-Having a PR merged is great; it shows that you are familiar with GitHub, but don't worry too much about number of PRs merged, etc. We personally care more about cool things built and problems you solved using HoloViz packages!
+Having a PR merged is great; it shows that you are familiar with GitHub, but don't worry too much about number of PRs merged, etc. We personally care more about **cool things built and problems** you solved using HoloViz packages! However, please do not tag us unless it's been days and you haven't been replied to.
 
 Note, if you're going to use AI, be sure you're willing to read through it yourself too, because we might have to sift through hundreds of applications! Few tips: it's not fun to read through pages of AI generated text, less is more, and imagine yourself as the reviewer. Lastly, be sure to actually register on the official [GSoC](https://summerofcode.withgoogle.com/register/contributor) page.
 ## **Mentors**
